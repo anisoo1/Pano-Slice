@@ -1,0 +1,6 @@
+{
+  "name": "PanoSlice",
+  "description": "Slice wide photographs into perfectly aligned panels for social media carousel posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
